@@ -1,0 +1,4 @@
+# No external dependencies: the demo and tests use only the Python standard library.
+# Optional, only if you wire the contract up through Python like the original prototype:
+# web3
+# Django
